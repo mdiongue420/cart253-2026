@@ -1,6 +1,6 @@
 /**
- * Title of Project
- * Author Name
+ * Final Project - CART 253
+ * Maimouna
  * 
  * word mosaique 
  * PLEASE REMOVE A GRADE FROM MY WORK IF IT'S GRADED!
