@@ -1,8 +1,8 @@
 /**
- * Cycle
+ * Change
  * Maimouna
  * 
- * Cycle of life
+ * 
  * Every time user click on the clouds, the clouds move through the frame, experiencing all 4 seasons of the year.
  */
 
@@ -28,6 +28,11 @@ let cloud = {
 };
 
 let sun = {
+  x: 150,
+  y: 550, // Starts below/near the bottom of a 500px canvas
+  size: 100,
+  speed: 2,
+  step: 25,
   r: 255,
   g: 215,
   b: 0
@@ -36,12 +41,12 @@ let sun = {
 // Progress tracker used to end the animation state
 let progress = {
   x: 0,
-  speed: 2
+  speed: 1.5
 };
 
 // Title and ending text
 let titleString = "Day to Night";
-let endingString = "Nightfall.";
+let endingString = "The End";
 
 // State definitions
 const States = {
@@ -71,7 +76,7 @@ function draw() {
 }
 
 function title() {
-  background("#0000ff");
+  background("#ff0066");
 
   push();
   fill("#ffffff");
@@ -104,12 +109,13 @@ function animation() {
   cloud.g = constrain(cloud.g - 1, 0, 255);
   cloud.b = constrain(cloud.b - 1, 0, 255);
 
-  // Sun
+  // Sun (moving from bottom to top)
   push();
   noStroke();
   fill(sun.r, sun.g, sun.b);
-  circle(150, 220, 100);
+  circle(sun.x, sun.y, sun.size);
   pop();
+
   sun.r = constrain(sun.r - 1, 0, 255);
   sun.g = constrain(sun.g - 1, 0, 255);
   sun.b = constrain(sun.b - 1, 0, 255);
@@ -123,11 +129,30 @@ function animation() {
   moon.r = constrain(moon.r + 1, 0, 255);
   moon.g = constrain(moon.g + 1, 0, 255);
   moon.b = constrain(moon.b + 1, 0, 255);
+  // Change colors continuously while any key is held down
+  if (keyIsPressed && key === " ") {
+    sky.r = constrain(sky.r - 1, 0, 255);
+    sky.g = constrain(sky.g - 1, 0, 255);
+    sky.b = constrain(sky.b - 1, 0, 255);
+
+    cloud.r = constrain(cloud.r - 1, 0, 255);
+    cloud.g = constrain(cloud.g - 1, 0, 255);
+    cloud.b = constrain(cloud.b - 1, 0, 255);
+
+    moon.r = constrain(moon.r + 1, 0, 255);
+    moon.g = constrain(moon.g + 1, 0, 255);
+    moon.b = constrain(moon.b + 1, 0, 255);
+  }
 
   // Advance timer/progress and switch to ENDING when complete
   progress.x += progress.speed;
   if (progress.x > width) {
     state = States.ENDING;
+  }
+}
+function keyPressed() {
+  if (state === States.ANIMATION && key === " ") {
+    sun.y -= sun.step;
   }
 }
 
@@ -140,12 +165,3 @@ function ending() {
   pop();
 }
 
-/**
-
-
-/**
- * OOPS I DIDN'T DESCRIBE WHAT MY DRAW DOES!
-*/
-function draw() {
-
-}
