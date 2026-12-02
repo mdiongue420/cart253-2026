@@ -45,5 +45,5 @@ Maimouna coursework repository for CART253
 [link to rain n clouds](http://127.0.0.1:5500/cart253-2026/Arrays%20Prototype/Rain%20n%20Clouds/)
 ### Dots n Obstacles
 [link to dots and obstacles](http://127.0.0.1:5500/cart253-2026/Arrays%20Prototype/fill%20the%20buckets/)
-### Final Project prototype (presentation version)
+## Final Project prototype (presentation version)
 [link to Final project (presentation version)](http://127.0.0.1:5500/cart253-2026/Final%20Project%20%20Cycle/)
