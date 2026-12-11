@@ -49,12 +49,12 @@ Maimouna coursework repository for CART253
 [link to Final project (presentation version)](http://127.0.0.1:5500/cart253-2026/Final%20Project%20%20Cycle/)
 ## Final Project
 
-[Reflective Journal](./journal)
+[Reflective Journal](https://github.com/mdiongue420/cart253-2026/blob/main/Journal.md)
 
-### Sky and Stard
+### Sky and Stars
+ 
+ ![Screenshot of prototype](./images/final_proto_screenshot.png)
 
-![Screenshot of prototype]("C:\Users\maimo\OneDrive\Pictures\Screenshots\Screenshot 2026-12-11 015510.png") 
+[View online](http://127.0.0.1:5500/cart253-2026/Final%20Project%20%20Cycle/)
 
-[View online](https://pippinbarr.github.io/cart253/final/prototype/)
-
-[View code](https://github.com/pippinbarr/cart253/tree/main/final/prototype/)
+[View code](https://github.com/mdiongue420/cart253-2026/blob/main/Final%20Project%20%20Cycle/js/script.js)
