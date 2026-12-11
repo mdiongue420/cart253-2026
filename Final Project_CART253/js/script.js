@@ -16,7 +16,7 @@ function setup() {
 }
 
 function draw() {
-  background(20, 20, 30);
+  background(240,255,255);
   
   // Define the size of each tile in the mosaic
   let tileW = 100;
@@ -34,12 +34,7 @@ function draw() {
       let g = map(y, 0, height, 100, 255);
       let b = 220;
       
-      // Alternate brightness like mosaic tiles
-      if ((Math.floor(x / tileW) + Math.floor(y / tileH)) % 2 === 0) {
-        fill(r, g, b);
-      } else {
-        fill(r * 0.5, g * 0.5, b * 0.7);
-      }
+
       
       textSize(16);
       text(displayText, x, y);

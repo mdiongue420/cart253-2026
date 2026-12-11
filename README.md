@@ -47,3 +47,14 @@ Maimouna coursework repository for CART253
 [link to dots and obstacles](http://127.0.0.1:5500/cart253-2026/Arrays%20Prototype/fill%20the%20buckets/)
 ## Final Project prototype (presentation version)
 [link to Final project (presentation version)](http://127.0.0.1:5500/cart253-2026/Final%20Project%20%20Cycle/)
+## Final Project
+
+[Reflective Journal](./journal)
+
+### Sky and Stard
+
+![Screenshot of prototype]("C:\Users\maimo\OneDrive\Pictures\Screenshots\Screenshot 2026-12-11 015510.png") 
+
+[View online](https://pippinbarr.github.io/cart253/final/prototype/)
+
+[View code](https://github.com/pippinbarr/cart253/tree/main/final/prototype/)
