@@ -1,5 +1,5 @@
 /**
- * The sky and colors
+ * The sky and stars
  * Maimouna
  * 
  * This project is a simple animation that transitions from day to night, with the sun, clouds, and moon moving across the sky. The user can interact with the animation by clicking to add stars and pressing keys to change the colors of the sky, clouds, sun, and moon.
