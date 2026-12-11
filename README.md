@@ -52,6 +52,14 @@ Maimouna coursework repository for CART253
 [Reflective Journal](https://github.com/mdiongue420/cart253-2026/blob/main/Journal.md)
 
 ### Sky and Stars
+
+## How to Test
+
+1. **Run the sketch:** Open the project by clicking on the following link : [View online](https://mdiongue420.github.io/cart253-2026/Final%20Project%20%20Cycle/)
+2. **Start the scene:** Click anywhere on the title screen to enter the scene.
+3. **Add stars:** Click anywhere on the canvas to spawn a white star at your cursor position.
+4. **Move the sun:** Press **Space** to move the sun horizontally across the sky under the clouds with different colors..
+5. **Change colors:** Press any key to randomly pick new colors for the sky, clouds, sun, and moon.
  
  ![Screenshot of prototype](./images/final_proto_screenshot.png)
 
